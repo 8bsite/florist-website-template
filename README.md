@@ -1,6 +1,6 @@
 # Free HTML florist website template with scroll animations and no libraries
 
-Florist website template: a one-page site for a flower shop that delivers in the evening, with this week's stems, a delivery track, standing orders, event pricing, workshops and an order form. Blush and chocolate grounds carry handwriting in hot pink and magenta. Its scroll motion runs on CSS with no libraries, in one HTML file of about 27 KB gzipped with an AGENTS.md, so Claude Code, Cursor or Codex can adapt it to your shop.
+Florist website template: a one-page site for an evening-delivery flower shop, with this week's stems, a delivery track, standing orders, event pricing, workshops and an order form. Of the free florist website templates, it suits a small shop with a set delivery window. Its scroll motion runs on CSS with no libraries, in one HTML file of about 27 KB gzipped with an AGENTS.md, so Claude Code or Cursor can adapt it.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) ![one HTML file: no build](https://img.shields.io/badge/one%20HTML%20file-no%20build-orange) ![dependencies: none](https://img.shields.io/badge/dependencies-none-brightgreen)
 
@@ -69,7 +69,7 @@ Not on its own. The file has no cart, checkout or payment code, and the order fo
 
 ## Is it the right base?
 
-This is the right base when the shop's week has a rhythm: stock that changes, a delivery window, regulars on standing orders, and dated classes. This is the light build: the same look and the same scroll behaviour, with no animation library and no script from a CDN. Measured here, it downloads about 27 KB of code gzipped in one file; the GSAP version needs about 73 KB and three extra requests. A [print studio](https://8b.com/templates/dotdrum/) with dated workshops and a price calculator fits a different template. As a wedding florist website template it works with the events and arrangements kept. Nothing on the page takes a payment.
+This flower shop website template is the right base when the shop's week has a rhythm: stock that changes, a delivery window, regulars on standing orders, and dated classes. This is the light build: the same look and the same scroll behaviour, with no animation library and no script from a CDN. It downloads about 27 KB of code gzipped in one file; the GSAP version needs about 73 KB. A [print studio](https://8b.com/templates/dotdrum/) with dated workshops and a price calculator fits a different template. As a wedding florist website template it works with the events and arrangements kept. Nothing on the page takes a payment.
 
 ## Before you publish
 
@@ -78,9 +78,9 @@ This is the right base when the shop's week has a rhythm: stock that changes, a 
 
 ## Tech
 
-No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 112 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout, while any load-in or looping animation still plays; with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
+No JavaScript libraries: CSS scroll-driven animations and a small inline motion script with its own smooth wheel scrolling, 118 KB, no build step. Chrome and Edge 111+, Safari 16.2+, Firefox 113+ (it uses color-mix(), container query units, cascade layers, small/dynamic viewport units). Without scroll-driven animations (Firefox today) the scroll motion and the smooth wheel are off and each section shows its finished layout (a load-in or a loop may still play); with "reduce motion" on, the page is complete and nothing moves on its own (hover effects stay).
 
-A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.4 from jsDelivr, 101 KB; its scroll motion also plays in Firefox. Use one of the two files.
+A GSAP build of the same page is [`index.gsap.html`](index.gsap.html): GSAP 3.13.0, ScrollTrigger, Lenis 1.3.4 from jsDelivr, 100 KB; its scroll motion also plays in Firefox. Use one of the two files.
 
 ## License
 

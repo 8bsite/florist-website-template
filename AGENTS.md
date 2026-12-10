@@ -14,11 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The motion parts `motion-gate` (head: sets `data-8b-live` on `<html>` only with scroll-driven animation support and no reduced motion), `motion-kit` and `motion`, and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
-- Selectors the scripts use:
-  - `section-script:navigation`: `.nav__menu` `.menu__close` `.menu__links`
-  - `section-script:opening`: `.op__hold`
-  - `section-script:contact`: `.ct__form` `.ct__done`
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Moth and Marigold` is 17, `after five` is 10, `rooms in bloom` is 14, `goodnight` is 9, `dear marigold` is 13.
 - The brand marks in the nav and the footer are drawn from simple shapes (an inline SVG and three CSS blocks), not images: recolour them through the CSS variables, or replace them with your logo.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #eecbc0 (blush page background and cards), `--color-2` #331917 (chocolate text and dark sections), `--color-3` #fc72c4 (hot pink script lines and button hover), `--color-4` #a0146c (magenta workshop band, distance pins and second script colour); body text needs 4.5:1 contrast.
@@ -33,7 +29,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md or `previe
 - Plan an event buttons (first screen and events): now #events and #contact; owner's target: your event enquiry form or booking URL.
 - Save a seat in the workshops section: now #contact; owner's target: your workshop booking or ticket URL.
 - See every arrangement (row link under arrangements) and Instagram in the footer: now https://www.instagram.com/; owner's target: your Instagram profile or portfolio URL.
-- The form in `#contact` (fields `name`, `contact`, `date`, `budget`, `note`) sends nothing; `section-script:contact` handles its submit in the page (read it before you connect a service). Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it and the script.
+- The form in `#contact` (fields `name`, `contact`, `date`, `budget`, `note`) sends nothing. Formspree: `action="https://formspree.io/f/<id>"` and `fetch` POST `new FormData(form)` first. Netlify: `data-netlify="true"` and a hidden `form-name`. Or delete it.
 - The name Moth & Marigold (any letter case); the favicon letter and colours in `<link rel="icon">`.
 - Photos (27, Unsplash: opening 1, season 6, work 6, dusk 5, events 6, school 1, notes 1, contact 1): `src`, no `srcset`/`sizes`, `width`/`height` to the ratio, `alt`, CREDITS.md.
 - `<title>`, meta description, og tags.
