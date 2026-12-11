@@ -1,0 +1,26 @@
+/* section:dusk: from the HTML version's <style data-8b-part="section:dusk"> block */
+@layer template.sections {
+#dusk { background: var(--color-1); color: var(--color-2); }
+#dusk .dusk__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: end; gap: 18px clamp(24px, 4vw, 64px); padding: clamp(90px, 12vw, 170px) var(--space-1) clamp(30px, 5vw, 64px); }
+#dusk .dusk__head .m-text-3 { grid-column: 1 / -1; }
+#dusk .dusk__intro { max-width: 44ch; }
+#dusk .dusk__panel { position: relative; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); grid-template-rows: auto 1fr; gap: 24px clamp(24px, 4vw, 64px); min-height: 88svh; padding: clamp(84px, 12vh, 124px) var(--space-1) clamp(40px, 7vh, 72px); overflow: clip; }
+#dusk .dusk__hour { grid-column: 1; grid-row: 1; font-size: clamp(72px, 14vw, 220px); white-space: nowrap; }
+#dusk .dusk__copy { grid-column: 1; grid-row: 2; align-self: end; display: grid; gap: 14px; max-width: 42ch; }
+#dusk .dusk__copy .m-text-4 { font-size: clamp(26px, 3vw, 42px); }
+#dusk .dusk__night { font-size: clamp(64px, 8.4vw, 128px); line-height: 1.25; margin-top: 4px; }
+#dusk .dusk__ph { grid-column: 2; grid-row: 1 / span 2; align-self: center; aspect-ratio: 4 / 5; max-height: 72svh; overflow: clip; }
+#dusk .dusk__ph img { width: 100%; height: 100%; object-fit: cover; }
+#dusk .dusk__panel:nth-child(2) { background: var(--color-3); color: var(--color-2); }
+#dusk .dusk__panel:nth-child(3) { background: var(--color-4); color: var(--color-1); }
+#dusk .dusk__panel:nth-child(4) { background: color-mix(in oklab, var(--color-4) 42%, var(--color-2)); color: var(--color-1); }
+#dusk .dusk__panel:nth-child(5) { background: var(--color-2); color: var(--color-1); }
+@media (max-width: 760px) {
+  #dusk .dusk__head { grid-template-columns: minmax(0, 1fr); }
+  #dusk .dusk__panel { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto 1fr; gap: 18px; min-height: 0; padding-top: 64px; padding-bottom: 48px; }
+  #dusk .dusk__hour { font-size: clamp(64px, 21vw, 96px); }
+  #dusk .dusk__ph { grid-column: 1; grid-row: 2; aspect-ratio: 4 / 3; max-height: 34svh; width: 100%; }
+  #dusk .dusk__copy { grid-row: 3; }
+  #dusk .dusk__night { font-size: clamp(52px, 16vw, 80px); }
+}
+}

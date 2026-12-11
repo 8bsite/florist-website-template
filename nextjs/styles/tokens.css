@@ -1,0 +1,13 @@
+/* tokens: from the HTML version's <style data-8b-part="tokens"> block */
+@layer template.tokens {
+:root {
+  --color-1: #eecbc0;
+  --color-2: #331917;
+  --color-3: #fc72c4;
+  --color-4: #a0146c;
+  --font-1: "TikTok Sans", "TikTok Sans Fallback", Arial, sans-serif;
+  --font-2: "Brygada 1918", "Brygada 1918 Fallback", Georgia, serif;
+  --font-3: "Playwrite US Trad", "Playwrite US Trad Fallback", Georgia, Arial, cursive;
+  --space-1: clamp(16px, 2vw, 28px);
+}
+}

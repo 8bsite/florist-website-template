@@ -1,0 +1,15 @@
+/* scene:letter: from the HTML version's <style data-8b-part="scene:letter"> block */
+@layer template.scenes {
+[data-8b-live] #notes .nt__frame > img { animation-timeline: --notes-t1; animation-range: cover 30vh cover calc(100% - 70vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes notes-div-nt-frame-img-translate-d { 0% { translate: 0px 0px; } 100% { translate: 0px -27.523%; } }
+@keyframes notes-div-nt-frame-img-translate-m { 0% { translate: 0px 0px; } 100% { translate: 0px -27.636%; } }
+@media (min-width: 760px) {
+  [data-8b-live] #notes { timeline-scope: --notes-t1; }
+  [data-8b-live] #notes .nt__letter { view-timeline: --notes-t1 block; view-timeline-inset: 0; }
+  [data-8b-live] #notes .nt__frame > img { animation-name: notes-div-nt-frame-img-translate-d; }
+}
+@media (max-width: 759px) {
+  [data-8b-live] #notes .nt__frame > img { animation-name: notes-div-nt-frame-img-translate-m; }
+  [data-8b-live] #notes .nt__frame { view-timeline: --notes-t1 block; view-timeline-inset: 0; }
+}
+}

@@ -1,0 +1,17 @@
+/* section:faq: from the HTML version's <style data-8b-part="section:faq"> block */
+@layer template.sections {
+#faq { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 24px clamp(24px, 4vw, 64px); padding: clamp(90px, 12vw, 170px) var(--space-1) clamp(80px, 10vw, 140px); background: var(--color-1); color: var(--color-2); }
+#faq .fq__head { display: grid; gap: 18px; align-content: start; }
+#faq .fq__item { position: relative; }
+#faq .fq__line { position: absolute; left: 0; right: 0; top: 0; height: 1px; background: currentColor; transform-origin: 0 50%; }
+#faq summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; cursor: pointer; list-style: none; }
+#faq summary::-webkit-details-marker { display: none; }
+#faq summary .m-text-4 { font-size: clamp(20px, 1.9vw, 26px); }
+#faq .fq__sign { position: relative; flex: 0 0 18px; height: 18px; }
+#faq .fq__sign::before, #faq .fq__sign::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1.5px; background: currentColor; transition: rotate .35s cubic-bezier(.5, 0, .1, 1); }
+#faq .fq__sign::after { rotate: 90deg; }
+#faq details[open] .fq__sign::after { rotate: 0deg; }
+#faq .fq__item p { max-width: 60ch; padding: 0 0 24px; }
+#faq .fq__list { border-bottom: 1px solid currentColor; }
+@media (max-width: 760px) { #faq { grid-template-columns: minmax(0, 1fr); } }
+}

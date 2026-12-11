@@ -1,0 +1,29 @@
+/* scene:bench: from the HTML version's <style data-8b-part="scene:bench"> block */
+@layer template.scenes {
+[data-8b-live] #season .bench__deck > .bench__ph { z-index: calc(6 + var(--i) * -1); }
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] #season { timeline-scope: --season-t1; }
+[data-8b-live] #season .bench__rows { view-timeline: --season-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #season .bench__rows > .bench__row > .bench__name, [data-8b-live] #season .bench__deck > figure:nth-of-type(-n+5), [data-8b-live] #season .bench__deck > figure:is(:nth-of-type(2), :nth-of-type(3), :nth-of-type(4), :nth-of-type(5), :nth-of-type(6)) > img { animation-timeline: --season-t1; animation-fill-mode: both; }
+[data-8b-live] #season .bench__rows > .bench__row > .bench__name { animation-name: season-h3-bench-name-fontweight-2, season-h3-bench-name-color-2; animation-range: cover calc(-4.9999% + 16.6666% * var(--i) + 42.9999vh - 16.6666vh * var(--i)) cover calc(15.8333% + 16.6667% * var(--i) + 22.1667vh - 16.6667vh * var(--i)); animation-timing-function: linear; }
+[data-8b-live] #season .bench__rows > li:first-of-type > .bench__name { animation-name: season-h3-bench-name-fontweight, season-h3-bench-name-color; animation-range: cover 38vh cover calc(15.8333% + 22.1667vh); }
+[data-8b-live] #season .bench__rows > li:last-of-type > .bench__name { animation-name: season-h3-bench-name-fontweight-6, season-h3-bench-name-color-6; animation-range: cover calc(78.3333% - 40.3333vh) cover calc(82.5% - 44.5vh); }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(1) { animation-name: season-figure-bench-ph-translate; animation-range: cover calc(9.1667% + 28.8333vh) cover calc(16.6667% + 21.3333vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(2) > img { animation-name: season-figure-bench-ph-img-scale; animation-range: cover calc(9.1667% + 28.8333vh) cover calc(19.1667% + 18.8333vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(2) { animation-name: season-figure-bench-ph-translate; animation-range: cover calc(25.8333% + 12.1667vh) cover calc(33.3333% + 4.6667vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(3) > img { animation-name: season-figure-bench-ph-img-scale; animation-range: cover calc(25.8333% + 12.1667vh) cover calc(35.8333% + 2.1667vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(3) { animation-name: season-figure-bench-ph-translate; animation-range: cover calc(42.5% - 4.5vh) cover calc(50% - 12vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(4) > img { animation-name: season-figure-bench-ph-img-scale; animation-range: cover calc(42.5% - 4.5vh) cover calc(52.5% - 14.5vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(4) { animation-name: season-figure-bench-ph-translate; animation-range: cover calc(59.1667% - 21.1667vh) cover calc(66.6667% - 28.6667vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(5) > img { animation-name: season-figure-bench-ph-img-scale; animation-range: cover calc(59.1667% - 21.1667vh) cover calc(69.1667% - 31.1667vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(5) { animation-name: season-figure-bench-ph-translate; animation-range: cover calc(75.8333% - 37.8333vh) cover calc(83.3333% - 45.3333vh); animation-timing-function: var(--ease-power2-inout); transform: none; }
+[data-8b-live] #season .bench__deck > figure:nth-of-type(6) > img { animation-name: season-figure-bench-ph-img-scale; animation-range: cover calc(75.8333% - 37.8333vh) cover calc(85.8333% - 47.8333vh); animation-timing-function: cubic-bezier(0.3333, 0.6667, 0.6667, 1); transform: none; }
+@keyframes season-h3-bench-name-fontweight { 0% { font-weight: 400; } 26.3158% { font-weight: 600; } 73.6842% { font-weight: 600; } 100% { font-weight: 400; } }
+@keyframes season-h3-bench-name-color { 0% { color: var(--color-2); } 26.3158% { color: var(--color-4); } 73.6842% { color: var(--color-4); } 100% { color: var(--color-2); } }
+@keyframes season-figure-bench-ph-translate { 0% { translate: 0px 0px; } 100% { translate: -100% 0px; } }
+@keyframes season-figure-bench-ph-img-scale { 0% { scale: 1.14; } 100% { scale: 1; } }
+@keyframes season-h3-bench-name-fontweight-2 { 0% { font-weight: 400; } 20% { font-weight: 600; } 80% { font-weight: 600; } 100% { font-weight: 400; } }
+@keyframes season-h3-bench-name-color-2 { 0% { color: var(--color-2); } 20% { color: var(--color-4); } 80% { color: var(--color-4); } 100% { color: var(--color-2); } }
+@keyframes season-h3-bench-name-fontweight-6 { 0% { font-weight: 400; } 100% { font-weight: 600; } }
+@keyframes season-h3-bench-name-color-6 { 0% { color: var(--color-2); } 100% { color: var(--color-4); } }
+}

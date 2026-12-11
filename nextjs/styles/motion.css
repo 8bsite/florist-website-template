@@ -1,0 +1,18 @@
+/* motion: from the HTML version's <style data-8b-part="motion"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power2-inout: linear(0, 0.0001, 0.0005, 0.0017, 0.004, 0.0078, 0.0135, 0.0214, 0.032, 0.0456, 0.0625, 0.0832, 0.108, 0.1373, 0.1715, 0.2109, 0.256, 0.3071, 0.3645, 0.4287, 0.5, 0.5713, 0.6355, 0.6929, 0.744, 0.7891, 0.8285, 0.8627, 0.892, 0.9168, 0.9375, 0.9544, 0.968, 0.9786, 0.9865, 0.9922, 0.996, 0.9983, 0.9995, 0.9999, 1); }
+[data-8b-live] [data-8b-motion~="ribbon"] { view-timeline: --motion-ribbon block; view-timeline-inset: 0; animation-name: motion-ribbon-translate; animation-timeline: --motion-ribbon; animation-range: cover 0% cover calc(50% - 8vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 1.1s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="rule"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="window"] { animation-name: motion-window-clippath; animation-duration: 1.25s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.76, 0, 0.24, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="window"].is-in { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="window"] img { animation-name: motion-window-img-scale; animation-duration: 1.7s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-8b-live] [data-8b-motion~="window"].is-in img { animation-play-state: running; }
+[data-8b-live] [data-8b-motion~="lift"] { animation-name: motion-lift; animation-duration: 1s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-8b-live] [data-8b-motion~="lift"].is-in { animation-play-state: running; }
+@keyframes motion-lift { 0% { translate: 0px 35%; clip-path: inset(0% 0% 100% 0%); } 99.998% { translate: 0px 0px; clip-path: inset(0% 0% -25% 0%); } 100% { translate: none; clip-path: none; } }
+@keyframes motion-ribbon-translate { 0% { translate: 34% 0px; } 100% { translate: 0px 0px; } }
+@keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+@keyframes motion-window-clippath { 0% { clip-path: inset(0% 42%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
+@keyframes motion-window-img-scale { 0% { scale: 1.18; } 100% { scale: 1; } }
+}

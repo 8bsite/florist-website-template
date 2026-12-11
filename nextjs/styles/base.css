@@ -1,0 +1,22 @@
+/* base: from the HTML version's <style data-8b-part="base"> block */
+@layer template.base {
+/* fallback faces */
+@font-face { font-family: "TikTok Sans Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 105.5%; ascent-override: 94.8%; descent-override: 28.4%; line-gap-override: 0%; }
+@font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 106.8%; ascent-override: 93.7%; descent-override: 28.1%; line-gap-override: 0%; }
+@font-face { font-family: "TikTok Sans Fallback"; src: local("Arial Black"), local("Arial-Black"), local("Arial Bold"); font-weight: 800 1000; size-adjust: 113%; ascent-override: 88.5%; descent-override: 26.5%; line-gap-override: 0%; }
+@font-face { font-family: "Brygada 1918 Fallback"; src: local("Georgia"); font-weight: 100 549; size-adjust: 98.6%; ascent-override: 93.3%; descent-override: 25.4%; line-gap-override: 0%; }
+@font-face { font-family: "Playwrite US Trad Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 121.9%; ascent-override: 117.3%; descent-override: 41%; line-gap-override: 0%; }
+/* end fallback faces */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: var(--8b-keep, 100%); }
+body { margin: 0; background: var(--color-1); color: var(--color-2); font-family: var(--font-1); font-size: 16px; line-height: 1.55; font-weight: 400; font-stretch: 100%; overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+button, input, textarea, select { font: inherit; color: inherit; }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.skip { position: absolute; left: var(--space-1); top: -60px; z-index: 100; background: var(--color-2); color: var(--color-1); padding: 10px 14px; }
+.skip:focus-visible { top: 10px; outline-color: var(--color-2); }
+}

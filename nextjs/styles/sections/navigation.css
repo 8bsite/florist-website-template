@@ -1,0 +1,24 @@
+/* section:navigation: from the HTML version's <style data-8b-part="section:navigation"> block */
+@layer template.sections {
+#navigation { position: fixed; inset: 0 0 auto; z-index: 40; display: flex; align-items: center; gap: clamp(16px, 2.4vw, 34px); height: 60px; padding: 0 var(--space-1); background: var(--color-1); color: var(--color-2); transition: translate .45s cubic-bezier(.5, 0, .1, 1); }
+#navigation.is-hidden { translate: 0 -100%; }
+#navigation .nav__brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-1); font-size: 15px; font-weight: 700; letter-spacing: 0.01em; }
+#navigation .nav__brand svg { width: 44px; height: 21px; display: block; }
+#navigation .nav__links { display: flex; gap: clamp(14px, 1.8vw, 26px); }
+#navigation .nav__cta { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-size: 15px; font-weight: 500; }
+#navigation .nav__menu { display: none; margin-left: auto; }
+#navigation .nav__menu svg { width: 16px; height: 16px; }
+@media (max-width: 1080px) { #navigation .nav__links { display: none; } }
+@media (max-width: 640px) {
+  #navigation { height: 56px; }
+  #navigation .nav__cta { display: none; }
+  #navigation .nav__menu { display: inline-grid; }
+}
+@media (prefers-reduced-motion: reduce) { #navigation { transition: none; } }
+#navigation .menu { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; padding: 14px var(--space-1) 28px; background: var(--color-2); color: var(--color-1); overflow-y: auto; }
+#navigation .menu[hidden] { display: none; }
+#navigation .menu .menu__top { display: flex; justify-content: space-between; align-items: center; }
+#navigation .menu .menu__links { display: grid; gap: 6px; margin: auto 0; padding: 28px 0; }
+#navigation .menu .menu__links a { font-family: var(--font-2); font-size: clamp(30px, 9vw, 48px); line-height: 1.1; text-transform: uppercase; text-decoration: none; }
+#navigation .menu .menu__foot { display: grid; gap: 8px; }
+}

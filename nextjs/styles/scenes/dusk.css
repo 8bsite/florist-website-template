@@ -1,0 +1,25 @@
+/* scene:dusk: from the HTML version's <style data-8b-part="scene:dusk"> block */
+@layer template.scenes {
+@property --opening-g { syntax: '<number>'; inherits: false; initial-value: 1; }
+[data-8b-live] #opening { timeline-scope: --opening-night; --opening-w1: -16%; --opening-w2: 8%; }
+[data-8b-live] #opening .op__night { view-timeline: --opening-night block; view-timeline-inset: 0; --opening-rx: 55%; will-change: clip-path; animation-name: opening-night-g, opening-night-clip; animation-timing-function: linear; }
+[data-8b-live] #opening .op__night, [data-8b-live] #opening .op__photo img, [data-8b-live] #opening .op__w, [data-8b-live] #opening .op__and, [data-8b-live] #opening .op__statement, [data-8b-live] #opening .op__ribbon { animation-timeline: --opening-night; animation-range: cover 0% cover 100vh; animation-fill-mode: both; }
+[data-8b-live] #opening .op__photo img { animation-name: opening-img-scale, opening-img-filter; animation-timing-function: linear; will-change: scale, filter; }
+[data-8b-live] #opening .op__w--1 { animation-name: opening-w1-translate; animation-timing-function: linear; will-change: translate; }
+[data-8b-live] #opening .op__w--2 { animation-name: opening-w2-translate; animation-timing-function: linear; will-change: translate; }
+[data-8b-live] #opening .op__and { animation-name: opening-and-scale; animation-timing-function: linear; will-change: scale; }
+[data-8b-live] #opening .op__statement { animation-name: opening-statement-translate; animation-range: cover 20vh cover 100vh; animation-timing-function: linear; }
+[data-8b-live] #opening .op__ribbon { animation-name: motion-ribbon-translate; animation-range: cover 30vh cover 100vh; animation-timing-function: linear; }
+@media (max-width: 759px) {
+  [data-8b-live] #opening { --opening-w1: -10%; --opening-w2: 5%; }
+  [data-8b-live] #opening .op__night { --opening-rx: 62%; }
+}
+@keyframes opening-night-g { 0%, 55% { --opening-g: 1; animation-timing-function: cubic-bezier(0.3333, 0, 0.6667, 0); } 100% { --opening-g: 81; } }
+@keyframes opening-night-clip { 0%, 99.9% { clip-path: ellipse(calc(var(--opening-rx) * var(--opening-g)) calc(90vh * var(--opening-g)) at 50% calc(90vh * var(--opening-g))); } 100% { clip-path: none; } }
+@keyframes opening-img-scale { 0% { scale: 1; } 100% { scale: 1.14; } }
+@keyframes opening-img-filter { 0% { filter: brightness(1) saturate(1); } 100% { filter: brightness(0.5) saturate(1.2); } }
+@keyframes opening-w1-translate { 0% { translate: 0px 0px; } 100% { translate: var(--opening-w1) 0px; } }
+@keyframes opening-w2-translate { 0% { translate: 0px 0px; } 100% { translate: var(--opening-w2) 0px; } }
+@keyframes opening-and-scale { 0% { scale: 1; } 100% { scale: 1.6; } }
+@keyframes opening-statement-translate { 0% { translate: 0px 16vh; } 100% { translate: 0px 0px; } }
+}

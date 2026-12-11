@@ -1,0 +1,12 @@
+/* section:work: from the HTML version's <style data-8b-part="section:work"> block */
+@layer template.sections {
+#work { padding: clamp(90px, 12vw, 170px) var(--space-1) clamp(70px, 9vw, 120px); background: var(--color-2); color: var(--color-1); overflow: clip; }
+#work .work__head { display: grid; justify-items: center; gap: 18px; text-align: center; }
+#work .work__ribbon { text-align: center; margin: clamp(0px, 1vw, 12px) 0 clamp(18px, 3vw, 40px); }
+#work .work__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(30px, 4vw, 56px) 8px; }
+#work .work__ph { aspect-ratio: 4 / 5; overflow: clip; background: color-mix(in oklab, var(--color-1) 14%, var(--color-2)); }
+#work .work__ph img { width: 100%; height: 100%; object-fit: cover; }
+#work figcaption { display: grid; gap: 4px; padding-top: 12px; }
+#work .m-rowlink { margin-top: clamp(44px, 6vw, 84px); }
+@media (max-width: 760px) { #work .work__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 8px; } }
+}

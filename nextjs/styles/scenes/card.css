@@ -1,0 +1,11 @@
+/* scene:card: from the HTML version's <style data-8b-part="scene:card"> block */
+@layer template.scenes {
+[data-8b-live] #contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #contact .ct__card, [data-8b-live] #contact .ct__room > img { animation-timeline: --contact-t1; animation-range: cover 0% cover 70vh; animation-fill-mode: both; transform: none; }
+[data-8b-live] #contact .ct__card { animation-name: contact-div-ct-card-translate, contact-div-ct-card-rotate; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #contact .ct__room > img { animation-name: contact-figure-ct-room-img-translate, contact-figure-ct-room-img-scale; animation-timing-function: linear; }
+@keyframes contact-div-ct-card-translate { 0% { translate: 62px 0px; } 0.002% { translate: 61.963vw 0px; } 100% { translate: 0px 0px; } }
+@keyframes contact-div-ct-card-rotate { 0% { rotate: 4deg; } 100% { rotate: 0deg; } }
+@keyframes contact-figure-ct-room-img-translate { 0% { translate: -6% 0px; } 100% { translate: 0px 0px; } }
+@keyframes contact-figure-ct-room-img-scale { 0% { scale: 1.14; } 100% { scale: 1; } }
+}

@@ -1,0 +1,13 @@
+/* scene:mark: from the HTML version's <style data-8b-part="scene:mark"> block */
+@layer template.scenes {
+[data-8b-live] { --ease-power1-inout: linear(0, 0.0013, 0.005, 0.0112, 0.02, 0.0313, 0.045, 0.0612, 0.08, 0.1013, 0.125, 0.1512, 0.18, 0.2112, 0.245, 0.2813, 0.32, 0.3613, 0.405, 0.4512, 0.5, 0.5487, 0.595, 0.6388, 0.68, 0.7188, 0.755, 0.7887, 0.82, 0.8488, 0.875, 0.8988, 0.92, 0.9387, 0.955, 0.9688, 0.98, 0.9888, 0.995, 0.9988, 1); }
+[data-8b-live] #footer .ft__mark { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
+[data-8b-live] #footer .ft__rect, [data-8b-live] #footer .ft__dome, [data-8b-live] #footer .ft__bar { animation-timeline: --footer-t1; animation-fill-mode: both; transform: none; }
+[data-8b-live] #footer .ft__rect, [data-8b-live] #footer .ft__dome { animation-range: cover 0% cover calc(50% - 50vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+[data-8b-live] #footer .ft__rect { animation-name: footer-span-ft-rect-translate; }
+[data-8b-live] #footer .ft__dome { animation-name: footer-span-ft-dome-translate; }
+[data-8b-live] #footer .ft__bar { animation-name: footer-span-ft-bar-scale; animation-range: cover calc(40% - 40vh) cover calc(100% - 100vh); animation-timing-function: var(--ease-power1-inout); transform-origin: 0% 50%; }
+@keyframes footer-span-ft-rect-translate { 0% { translate: -70% 0px; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-ft-dome-translate { 0% { translate: 0px 75%; } 100% { translate: 0px 0px; } }
+@keyframes footer-span-ft-bar-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
+}

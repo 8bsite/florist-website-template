@@ -1,0 +1,20 @@
+/* section:notes: from the HTML version's <style data-8b-part="section:notes"> block */
+@layer template.sections {
+#notes { padding: clamp(90px, 12vw, 170px) var(--space-1) clamp(80px, 10vw, 140px); background: var(--color-2); color: var(--color-1); overflow: clip; }
+#notes .nt__head { display: grid; justify-items: center; gap: 18px; text-align: center; }
+#notes .nt__ribbon { text-align: center; margin: 0 0 clamp(18px, 3vw, 40px); }
+#notes .nt__feature { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(20px, 3vw, 48px); align-items: start; }
+#notes .nt__frame { position: sticky; top: calc(var(--nav-h, 60px) + 4vh); height: min(78svh, 62vw); overflow: clip; background: color-mix(in oklab, var(--color-1) 14%, var(--color-2)); }
+#notes .nt__frame img { width: 100%; height: 138%; object-fit: cover; }
+#notes .nt__letter { display: grid; gap: 18px; align-content: start; }
+#notes .nt__title { font-size: clamp(32px, 4vw, 56px); }
+#notes .nt__q { font-family: var(--font-2); font-size: clamp(19px, 1.7vw, 23px); line-height: 1.35; }
+#notes .nt__a { max-width: 58ch; }
+#notes .nt__sign { font-family: var(--font-3); font-size: clamp(30px, 3vw, 42px); line-height: 1.6; font-weight: 200; color: var(--color-4); }
+#notes .nt__more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px clamp(20px, 3vw, 48px); margin-top: clamp(30px, 4vw, 56px); }
+#notes .nt__more li { display: grid; gap: 10px; align-content: start; padding-top: 18px; border-top: 1px solid color-mix(in oklab, var(--color-1) 40%, transparent); }
+@media (max-width: 760px) {
+  #notes .nt__feature, #notes .nt__more { grid-template-columns: minmax(0, 1fr); }
+  #notes .nt__frame { position: relative; top: auto; height: 62svh; }
+}
+}

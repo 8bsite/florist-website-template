@@ -1,0 +1,22 @@
+/* section:events: from the HTML version's <style data-8b-part="section:events"> block */
+@layer template.sections {
+#events { padding: clamp(90px, 12vw, 170px) var(--space-1) clamp(90px, 11vw, 150px); background: var(--color-2); color: var(--color-1); overflow: clip; }
+#events .ev__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 22px clamp(24px, 4vw, 64px); align-items: start; padding-bottom: clamp(44px, 6vw, 80px); }
+#events .ev__title { display: grid; gap: 18px; }
+#events .ev__side { display: grid; gap: 24px; justify-items: start; }
+#events .ev__kinds { display: grid; gap: 0; width: 100%; border-top: 1px solid color-mix(in oklab, var(--color-1) 40%, transparent); }
+#events .ev__kinds li { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 18px; padding: 14px 0; border-bottom: 1px solid color-mix(in oklab, var(--color-1) 40%, transparent); }
+#events .ev__board { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-areas: "a b c d" "a e f d"; gap: 8px; }
+#events .ev__ph { position: relative; aspect-ratio: 1; overflow: clip; background: color-mix(in oklab, var(--color-1) 14%, var(--color-2)); }
+#events .ev__ph:nth-child(1) { grid-area: a; aspect-ratio: auto; }
+#events .ev__ph:nth-child(2) { grid-area: b; }
+#events .ev__ph:nth-child(3) { grid-area: c; }
+#events .ev__ph:nth-child(4) { grid-area: d; aspect-ratio: auto; }
+#events .ev__ph:nth-child(5) { grid-area: e; }
+#events .ev__ph:nth-child(6) { grid-area: f; }
+#events .ev__ph img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 760px) {
+  #events .ev__head { grid-template-columns: minmax(0, 1fr); }
+  #events .ev__board { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-areas: "a b" "a c" "e d" "f d"; }
+}
+}

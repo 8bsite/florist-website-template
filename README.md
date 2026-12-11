@@ -62,7 +62,7 @@ No agent? Click **[Use this template](https://github.com/new?template_name=flori
 No. The form asks for a name, a phone or email, the evening, a budget and a note, checks that name and contact are filled in, then shows a thank-you line and sends nothing. Connect Formspree or Netlify Forms, or delete the form with its script and keep the email link. Reword the thank-you line, which promises a call before five.
 
 **Does this version need GSAP, Lenis or any other library?**  
-No. The scroll motion is CSS scroll-driven animation, and a short inline script reveals headings and smooths the mouse wheel. Nothing changes for the visitor, and the page loads 27 KB of code gzipped in one file against 73 KB. Keep the gate script, the data-8b-section and data-8b-motion attributes and the inline kit; the [first steps in Claude Code](https://8b.com/templates/for-claude-code/) cover such edits.
+No. The scroll motion is CSS scroll-driven animation, and a short inline script reveals headings and smooths the mouse wheel. Nothing changes for the visitor, and the page loads 27 KB of code gzipped in one file against 73 KB. Keep the gate script, the data-8b-section and data-8b-motion attributes and the inline kit; the first steps for a [Claude Code website template](https://8b.com/templates/for-claude-code/) cover such edits.
 
 **Can it work for florist ecommerce websites that take payments?**  
 Not on its own. The file has no cart, checkout or payment code, and the order form sends nothing until you connect a service. Point the Order for tonight, Build a bouquet and standing order buttons at your online shop or order page, and let this page carry the stems, the delivery hours, the events and the story.
@@ -75,6 +75,15 @@ This flower shop website template is the right base when the shop's week has a r
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, social, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/florist-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
