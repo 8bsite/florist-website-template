@@ -14,7 +14,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 
 ## Keep
 - Every `id`, `data-8b-section`, `data-8b-motion` and `data-8b-part` (`section:<id>` styles, `scene:<id>` animation).
-- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference)` and `@supports (animation-timeline: view())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
+- The parts `tokens`, `base`, `system`, `layers`, `motion` and the `8b` style and script (motion runs only inside `@media (prefers-reduced-motion: no-preference) and (scripting: enabled)` and `@supports (animation-timeline: view()) and (order: sibling-index())`, and the script checks the same), and every other `data-8b-*` attribute (`data-8b-items` groups, `data-8b-off`, `data-8b-enter`): the CSS and the kit read them. Items ordered by `--i` follow their group; counts the CSS fixes are listed under Known limits (`data-8b-fixed` marks such a group).
 - `style="--len:N"` = characters in that display line, spaces included: `Moth and Marigold` is 17, `after five` is 10, `rooms in bloom` is 14, `goodnight` is 9, `dear marigold` is 13.
 - The brand marks in the nav and the footer are drawn from simple shapes (an inline SVG and three CSS blocks), not images: recolour them through the CSS variables, or replace them with your logo.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #eecbc0 (blush page background and cards), `--color-2` #331917 (chocolate text and dark sections), `--color-3` #fc72c4 (hot pink script lines and button hover), `--color-4` #a0146c (magenta workshop band, distance pins and second script colour); body text needs 4.5:1 contrast.
@@ -55,7 +55,7 @@ All demo text, never to be invented:
 - Without JavaScript the phone menu button cannot open the overlay; the links stay reachable in the footer.
 - Long words in the width-filling wordmark need the --len value updated, or the line overflows or looks small.
 - The motion is timed in the CSS for six stems with six photos on the bench, five dusk panels, six event photos and seven growers: a different count needs the nth-of-type rules, the --panels value and the animation ranges of that scene updated, or the frames, the track and the markers fall out of step.
-- Without CSS scroll-driven animations (Firefox today) or with reduced motion on, the dusk panels stand as a vertical stack instead of a sideways track, and every other section shows its finished layout.
+- Without CSS scroll-driven animations (older browsers) or with reduced motion on, the dusk panels stand as a vertical stack instead of a sideways track, and every other section shows its finished layout.
 
 ## Check
-375 and 1440 px, reduced motion on, a browser without scroll-driven animations (Firefox: the finished static layout), console clean; `data-8b-placeholder` and Moth & Marigold left only in class names.
+375 and 1440 px, reduced motion on, a browser older than Chrome 138, Safari 26.2 or Firefox 159 (the finished static layout), console clean; `data-8b-placeholder` and Moth & Marigold left only in class names.
