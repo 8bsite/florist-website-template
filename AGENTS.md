@@ -19,7 +19,7 @@ Upload `index.html`, LICENSE and CREDITS.md; not this file, README.md, `previews
 - The brand marks in the nav and the footer are drawn from simple shapes (an inline SVG and three CSS blocks), not images: recolour them through the CSS variables, or replace them with your logo.
 - Colours and fonts are variables in `:root` (`data-8b-part="tokens"`): `--color-1` #eecbc0 (blush page background and cards), `--color-2` #331917 (chocolate text and dark sections), `--color-3` #fc72c4 (hot pink script lines and button hover), `--color-4` #a0146c (magenta workshop band, distance pins and second script colour); body text needs 4.5:1 contrast.
 - With reduced motion the page must read in full.
-- Keep the header comment and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
+- Keep the header comment (its copyright notice is the one condition of the MIT license) and `<meta name="generator">`. Keep the "Design: 8B" footer link unless the site owner asks to remove it.
 
 ## Replace
 - `data-8b-placeholder` (og-image, favicon, phone, social, email, form): real value in, attribute out; no value, remove the row (no image: drop `og:image`, set `twitter:card` to `summary`).
